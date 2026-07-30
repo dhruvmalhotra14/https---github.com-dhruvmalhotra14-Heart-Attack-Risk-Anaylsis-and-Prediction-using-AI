@@ -103,7 +103,7 @@ def predict(
 
     try:
         confidence = np.max(model.predict_proba(sample)) * 100
-    except:
+    except AttributeError:
         confidence = None
 
     if prediction == 0:

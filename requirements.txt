@@ -1,4 +1,4 @@
-gradio
-numpy
+streamlit
 scikit-learn
+numpy
 joblib
